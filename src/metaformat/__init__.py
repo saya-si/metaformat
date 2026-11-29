@@ -1,0 +1,50 @@
+"""Metaformat: experimental locus/relation engine for attributable semantic facts."""
+
+from .engine import (
+    INHERITED_RELATIONS,
+    Locus,
+    NormalizerRegistry,
+    NORMALIZERS,
+    ResolvedRelation,
+    SemanticFact,
+    canonical_json,
+    content_id,
+    display_path,
+    emit_facts,
+    expand_relation_set,
+    get_at_path,
+    group_by_coordinate,
+    join_on_coordinate,
+    parse_path,
+    path_matches,
+    relations_for_path,
+    resolve_path,
+    seal_relation_set,
+    walk_nodes,
+)
+
+__version__ = "0.1.0a1"
+
+__all__ = [
+    "__version__",
+    "INHERITED_RELATIONS",
+    "Locus",
+    "NormalizerRegistry",
+    "NORMALIZERS",
+    "ResolvedRelation",
+    "SemanticFact",
+    "canonical_json",
+    "content_id",
+    "display_path",
+    "emit_facts",
+    "expand_relation_set",
+    "get_at_path",
+    "group_by_coordinate",
+    "join_on_coordinate",
+    "parse_path",
+    "path_matches",
+    "relations_for_path",
+    "resolve_path",
+    "seal_relation_set",
+    "walk_nodes",
+]
